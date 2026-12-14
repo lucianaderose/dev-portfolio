@@ -1,4 +1,4 @@
-# Dev Portfolio teste no dev
+# Dev Portfolio
 
 Índice dos meus projetos de desenvolvimento, com links para front-end, back-end, design e deploy.
 
